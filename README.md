@@ -2,7 +2,7 @@
 
 [![Website](https://img.shields.io/badge/Website-draw.lzkz.top-1971C2?style=flat-square)](https://draw.lzkz.top)
 [![Online Editor](https://img.shields.io/badge/Online_Editor-GouTu_AI-2F9E44?style=flat-square)](https://draw.lzkz.top/draw)
-[![npm](https://img.shields.io/npm/v/goutu?style=flat-square&color=6741D9)](https://www.npmjs.com/package/goutu)
+[![npm](https://img.shields.io/npm/v/goutu-ai?style=flat-square&color=6741D9)](https://www.npmjs.com/package/goutu-ai)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
 Official Agent Skills for generating hand-drawn **Excalidraw** technical diagrams (`.excalidraw` files & SVG previews) from natural language or codebases — covering 12 diagram types including system architecture, flowcharts, sequence diagrams, ER diagrams, network topology, data flows, state machines, mindmaps, org charts, timelines, comparisons, and quadrants.
@@ -39,25 +39,25 @@ npx skills add co-pine/goutu-skills --skill goutu-excalidraw-diagram
 
 ---
 
-## Works Offline with the `goutu` CLI & MCP Server
+## Works Offline with the `goutu-ai` CLI & MCP Server
 
-All skills pair seamlessly with the zero-dependency **[`goutu`](https://www.npmjs.com/package/goutu)** npm package ([source](https://github.com/co-pine/goutu)):
+All skills pair seamlessly with the zero-dependency **[`goutu-ai`](https://www.npmjs.com/package/goutu-ai)** npm package ([source](https://github.com/co-pine/goutu)):
 
 ```bash
 # List all 12 built-in diagram skills
-npx -y goutu skills
+npx -y goutu-ai skills
 
 # Assemble Excalidraw system prompt + skill layout rules
-npx -y goutu prompt --skill architecture
+npx -y goutu-ai prompt --skill architecture
 
 # Build & auto-repair raw elements JSON into a valid .excalidraw file
-npx -y goutu build elements.json --fix -o architecture.excalidraw
+npx -y goutu-ai build elements.json --fix -o architecture.excalidraw
 
 # Validate bindings, geometry, arrow points, and layout density
-npx -y goutu validate architecture.excalidraw
+npx -y goutu-ai validate architecture.excalidraw
 
 # Render a lightweight standalone SVG preview
-npx -y goutu svg architecture.excalidraw -o architecture.svg
+npx -y goutu-ai svg architecture.excalidraw -o architecture.svg
 ```
 
 ### Add as a Local Stdio MCP Server
@@ -65,9 +65,9 @@ npx -y goutu svg architecture.excalidraw -o architecture.svg
 ```json
 {
   "mcpServers": {
-    "goutu": {
+    "goutu-ai": {
       "command": "npx",
-      "args": ["-y", "goutu", "mcp"]
+      "args": ["-y", "goutu-ai", "mcp"]
     }
   }
 }
@@ -83,7 +83,7 @@ npx -y goutu svg architecture.excalidraw -o architecture.svg
 - **Diagram Prompt Examples (行业示例库)**: [https://draw.lzkz.top/examples](https://draw.lzkz.top/examples)
 - **Technical Diagramming Guides (绘图指南)**: [https://draw.lzkz.top/guides](https://draw.lzkz.top/guides)
 - **Tool Comparisons (Mermaid / draw.io / Excalidraw 对比)**: [https://draw.lzkz.top/compare](https://draw.lzkz.top/compare)
-- **CLI & MCP Package (`goutu`)**: [https://github.com/co-pine/goutu](https://github.com/co-pine/goutu) · [https://www.npmjs.com/package/goutu](https://www.npmjs.com/package/goutu)
+- **CLI & MCP Package (`goutu-ai`)**: [https://github.com/co-pine/goutu](https://github.com/co-pine/goutu) · [https://www.npmjs.com/package/goutu-ai](https://www.npmjs.com/package/goutu-ai)
 - **Open-Source Web Editor (`ai-excalidraw`)**: [https://github.com/co-pine/ai-excalidraw](https://github.com/co-pine/ai-excalidraw)
 
 ## License

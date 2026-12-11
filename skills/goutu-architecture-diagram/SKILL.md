@@ -37,16 +37,16 @@ Turn a repository or technical specification into a clean, layered hand-drawn Ex
 3. **Build, Repair & Validate Offline**
    ```bash
    # Pull the official GouTu AI layout prompt for the chosen skill
-   npx -y goutu prompt --skill architecture
+   npx -y goutu-ai prompt --skill architecture
 
    # Compile & auto-repair element bindings into a valid .excalidraw file
-   npx -y goutu build arch-elements.json --fix -o docs/architecture.excalidraw
+   npx -y goutu-ai build arch-elements.json --fix -o docs/architecture.excalidraw
 
    # Verify schema integrity & layout quality
-   npx -y goutu validate docs/architecture.excalidraw
+   npx -y goutu-ai validate docs/architecture.excalidraw
 
    # Optional lightweight SVG preview for Markdown READMEs
-   npx -y goutu svg docs/architecture.excalidraw -o docs/architecture.svg
+   npx -y goutu-ai svg docs/architecture.excalidraw -o docs/architecture.svg
    ```
 
 4. **Hand Off Cleanly**

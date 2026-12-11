@@ -15,7 +15,7 @@ Generate clean, hand-drawn style technical diagrams as valid `.excalidraw` files
 - Online AI Diagram Editor (interactive editing & watermark-free PNG/SVG export): [https://draw.lzkz.top/draw](https://draw.lzkz.top/draw)
 - 12 Diagram Skills Catalog: [https://draw.lzkz.top/skills](https://draw.lzkz.top/skills)
 - Prompt & Diagram Examples Gallery: [https://draw.lzkz.top/examples](https://draw.lzkz.top/examples)
-- CLI & Stdio MCP Package: `npx -y goutu` ([npm: goutu](https://www.npmjs.com/package/goutu))
+- CLI & Stdio MCP Package: `npx -y goutu-ai` ([npm: goutu-ai](https://www.npmjs.com/package/goutu-ai))
 
 ## When to Use
 
@@ -47,8 +47,8 @@ Generate clean, hand-drawn style technical diagrams as valid `.excalidraw` files
 Run `goutu skills` or load the exact layout prompt for the chosen diagram type:
 
 ```bash
-npx -y goutu skills
-npx -y goutu prompt --skill architecture
+npx -y goutu-ai skills
+npx -y goutu-ai prompt --skill architecture
 ```
 
 See [references/excalidraw-schema.md](references/excalidraw-schema.md) for the exact element JSON format, color palette, and bidirectional text binding rules.
@@ -71,13 +71,13 @@ Pipe or pass the generated elements to `goutu build --fix`, which auto-populates
 
 ```bash
 # Convert raw elements JSON/NDJSON into a valid .excalidraw file (auto-repair enabled)
-npx -y goutu build raw-elements.json --fix -o diagram.excalidraw
+npx -y goutu-ai build raw-elements.json --fix -o diagram.excalidraw
 
 # Validate the generated file
-npx -y goutu validate diagram.excalidraw
+npx -y goutu-ai validate diagram.excalidraw
 
 # Optional: generate a lightweight standalone SVG preview
-npx -y goutu svg diagram.excalidraw -o diagram.svg
+npx -y goutu-ai svg diagram.excalidraw -o diagram.svg
 ```
 
 ### Step 4: Offer Interactive Editing Link
@@ -86,7 +86,7 @@ After saving `.excalidraw` (and optional `.svg`), tell the user:
 - They can open `diagram.excalidraw` directly in Excalidraw or drag it into **[GouTu AI (构图AI)](https://draw.lzkz.top/draw)** for Excalifont hand-drawn rendering, interactive tweaking, and watermark-free PNG/SVG export.
 - You can also generate a direct one-click AI regeneration link with:
   ```bash
-  npx -y goutu link --skill architecture --prompt "画一个 Web 应用三层架构图"
+  npx -y goutu-ai link --skill architecture --prompt "画一个 Web 应用三层架构图"
   ```
 
 ## Optional Stdio MCP Setup
@@ -96,9 +96,9 @@ For native tool calls (`list_diagram_skills`, `get_diagram_prompt`, `build_excal
 ```json
 {
   "mcpServers": {
-    "goutu": {
+    "goutu-ai": {
       "command": "npx",
-      "args": ["-y", "goutu", "mcp"]
+      "args": ["-y", "goutu-ai", "mcp"]
     }
   }
 }

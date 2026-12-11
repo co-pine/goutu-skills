@@ -9,7 +9,7 @@ Every new element must define:
 - `type`: `"rectangle"` | `"ellipse"` | `"diamond"` | `"text"` | `"arrow"` | `"line"`
 - `x`, `y`, `width`, `height`: numeric coordinates in canvas pixels
 
-`npx -y goutu build` automatically fills required Excalidraw v2 metadata (`angle`, `seed`, `version`, `versionNonce`, `isDeleted`, `groupIds`, `updated`, `link`, `locked`, `originalText`, `baseline`, `fontFamily: 5`).
+`npx -y goutu-ai build` automatically fills required Excalidraw v2 metadata (`angle`, `seed`, `version`, `versionNonce`, `isDeleted`, `groupIds`, `updated`, `link`, `locked`, `originalText`, `baseline`, `fontFamily: 5`).
 
 ## 2. Two Types of Text Elements
 
@@ -29,7 +29,7 @@ Centering formula:
 - `text.x = shape.x + (shape.width - text.width) / 2`
 - `text.y = shape.y + (shape.height - text.height) / 2`
 
-If you forget `boundElements` on the container, `npx -y goutu build --fix` automatically repairs it.
+If you forget `boundElements` on the container, `npx -y goutu-ai build --fix` automatically repairs it.
 
 ## 3. Arrows and Orthogonal Polylines
 
